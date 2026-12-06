@@ -2,5 +2,6 @@
   "buildCommand": "",
   "installCommand": "",
   "outputDirectory": "public",
-  "framework": null
+  "framework": null,
+  "rewrites": [{ "source": "/api/status", "destination": "/demo-status.json" }]
 }
