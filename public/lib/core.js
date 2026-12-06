@@ -215,7 +215,8 @@ export function dataSentence(rd) {
 export function checkClaims(text, rd) {
   const known = [];
   rd.series.forEach((s) => s.values.forEach((v) => { if (v !== null) known.push(v); }));
-  const catNums = rd.categories.map((c) => Number(String(c).replace(/[^0-9.\-]/g, ''))).filter((n) => Number.isFinite(n) && String(n) !== '0');
+  // Category and series names ("2024", "Q3 2025") are labels, not values.
+  const catNums = [...rd.categories, ...rd.series.map((s) => s.name)].map((c) => Number(String(c).replace(/[^0-9.\-]/g, ''))).filter((n) => Number.isFinite(n) && String(n) !== '0');
   const out = [];
   // Thousands separators are allowed; "W1" or "Q3" are names, not numbers.
   const re = /(?<![\p{L}\d.])-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/gu;

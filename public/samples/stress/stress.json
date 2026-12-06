@@ -1,0 +1,298 @@
+[
+  {
+    "id": "bars_no_grid",
+    "kind": "bar",
+    "categories": [
+      "North",
+      "East",
+      "South",
+      "West",
+      "Central"
+    ],
+    "truth": [
+      {
+        "name": "Parcels",
+        "values": [
+          65.1,
+          88.3,
+          77.9,
+          31.1,
+          37.5
+        ]
+      }
+    ],
+    "meanErrPct": 0.97,
+    "maxErrPct": 1.93,
+    "missing": 0,
+    "categoriesRead": 5,
+    "model": "gemini-3.5-flash-lite",
+    "ms": 2401,
+    "reading": {
+      "is_chart": true,
+      "chart_type": "bar",
+      "title": "Parcels delivered per hour (no gridlines)",
+      "x_label": "",
+      "y_label": "Parcels",
+      "unit": "",
+      "log_scale": false,
+      "categories": [
+        "North",
+        "East",
+        "South",
+        "West",
+        "Central"
+      ],
+      "series": [
+        {
+          "name": "Parcels",
+          "values": [
+            66,
+            90,
+            78,
+            30,
+            37
+          ]
+        }
+      ],
+      "values_source": "estimated_from_axis",
+      "summary": "This bar chart displays parcels delivered per hour across five regions. East has the highest delivery rate at 90, while West has the lowest at 30.",
+      "caveats": [
+        "Values are estimated from the axis as there are no gridlines or printed labels."
+      ]
+    }
+  },
+  {
+    "id": "dense_bars",
+    "kind": "bar",
+    "categories": [
+      "00h",
+      "01h",
+      "02h",
+      "03h",
+      "04h",
+      "05h",
+      "06h",
+      "07h",
+      "08h",
+      "09h",
+      "10h",
+      "11h",
+      "12h",
+      "13h",
+      "14h",
+      "15h",
+      "16h",
+      "17h",
+      "18h",
+      "19h",
+      "20h",
+      "21h",
+      "22h",
+      "23h"
+    ],
+    "truth": [
+      {
+        "name": "Requests",
+        "values": [
+          53.7,
+          3.3,
+          50.6,
+          49.2,
+          30.1,
+          20.6,
+          19.1,
+          17.8,
+          28.8,
+          32.3,
+          35.1,
+          60.7,
+          49.0,
+          39.1,
+          60.4,
+          15.5,
+          12.3,
+          38.5,
+          5.5,
+          5.1,
+          32.9,
+          30.0,
+          56.2,
+          39.5
+        ]
+      }
+    ],
+    "meanErrPct": 0.08,
+    "maxErrPct": 0.33,
+    "missing": 0,
+    "categoriesRead": 24,
+    "model": "gemini-3.5-flash-lite",
+    "ms": 3111,
+    "reading": {
+      "is_chart": true,
+      "chart_type": "bar",
+      "title": "Requests per minute by hour (24 bars)",
+      "x_label": "",
+      "y_label": "Requests",
+      "unit": "",
+      "log_scale": false,
+      "categories": [
+        "00h",
+        "01h",
+        "02h",
+        "03h",
+        "04h",
+        "05h",
+        "06h",
+        "07h",
+        "08h",
+        "09h",
+        "10h",
+        "11h",
+        "12h",
+        "13h",
+        "14h",
+        "15h",
+        "16h",
+        "17h",
+        "18h",
+        "19h",
+        "20h",
+        "21h",
+        "22h",
+        "23h"
+      ],
+      "series": [
+        {
+          "name": "Requests",
+          "values": [
+            53.7,
+            3.3,
+            50.7,
+            49.2,
+            30.2,
+            20.6,
+            19.1,
+            17.8,
+            28.8,
+            32.4,
+            35.1,
+            60.8,
+            48.9,
+            39.1,
+            60.6,
+            15.6,
+            12.3,
+            38.5,
+            5.6,
+            5.1,
+            33,
+            30,
+            56.2,
+            39.6
+          ]
+        }
+      ],
+      "values_source": "estimated_from_axis",
+      "summary": "This bar chart displays the number of requests per minute across 24 hours. The volume fluctuates throughout the day, reaching its highest point at 11h with 60.8 requests and dropping to its lowest point at 19h with 5.1 requests.",
+      "caveats": []
+    }
+  },
+  {
+    "id": "two_lines_close",
+    "kind": "line",
+    "categories": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "truth": [
+      {
+        "name": "Store A",
+        "values": [
+          50.3,
+          45.7,
+          44.3,
+          41.4,
+          39.0,
+          42.1,
+          39.7,
+          39.6
+        ]
+      },
+      {
+        "name": "Store B",
+        "values": [
+          51.6,
+          44.8,
+          44.1,
+          41.6,
+          39.1,
+          40.3,
+          39.8,
+          41.6
+        ]
+      }
+    ],
+    "meanErrPct": 0.0,
+    "maxErrPct": 0.0,
+    "missing": 0,
+    "categoriesRead": 8,
+    "model": "gemini-3.5-flash-lite",
+    "ms": 3078,
+    "reading": {
+      "is_chart": true,
+      "chart_type": "line",
+      "title": "Weekly visitors, two stores that overlap",
+      "x_label": "",
+      "y_label": "Visitors (hundreds)",
+      "unit": "hundreds",
+      "log_scale": false,
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "series": [
+        {
+          "name": "Store A",
+          "values": [
+            50.3,
+            45.7,
+            44.3,
+            41.4,
+            39,
+            42.1,
+            39.7,
+            39.6
+          ]
+        },
+        {
+          "name": "Store B",
+          "values": [
+            51.6,
+            44.8,
+            44.1,
+            41.6,
+            39.1,
+            40.3,
+            39.8,
+            41.6
+          ]
+        }
+      ],
+      "values_source": "estimated_from_axis",
+      "summary": "This line chart displays weekly visitors in hundreds for two stores, Store A and Store B, from January to August. Both stores experienced a downward trend in visitors from January to May, reaching lows around 39. Store B starts highest at 51.6 in January, while Store A fluctuates more in the later months with a peak in June.",
+      "caveats": []
+    }
+  }
+]

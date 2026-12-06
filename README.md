@@ -19,7 +19,7 @@ Export: copy the alt text, CSV (spreadsheet formulas neutralised), or an accessi
 ```bash
 npm install
 npm start              # http://127.0.0.1:8787, demo mode (no key, no model calls)
-npm test               # 25 tests, no network
+npm test               # 26 tests, no network
 ```
 
 Live mode reads any chart you upload, drop, or paste:
@@ -51,6 +51,17 @@ node scripts/record.mjs http://127.0.0.1:8787/ "<path to chrome or chrome-headle
 ```
 
 This writes `public/samples/<id>.json`, `public/samples/benchmark.json` and `public/samples/index.json`.
+
+## Recorded results (2026-12-06, `gemini-3.5-flash-lite`, free tier)
+
+- Six samples: all read correctly; the worst single value was 0.4 % off (bus riders, read from gridlines).
+- In-app benchmark, 12 charts: 12/12 passed, chart type right 12/12, median error 0.0 % both with printed values and from gridlines, worst value 0.8 %, 1.9 to 3.0 s per chart.
+- These charts are clean and their values sit on a 0.5 or 1 step, so the benchmark is easy. `scripts/stress.py` draws three harder charts with matplotlib (no gridlines, 24 thin bars, two overlapping lines, values with one decimal) and reads them through `/api/read`:
+  - no gridlines, ticks only at 0/50/100: mean error 1.0 %, worst 1.9 % (88.3 read as 90; the model rounded to whole numbers and said so in a caveat)
+  - 24 bars: mean 0.1 %, worst 0.3 %
+  - two overlapping lines: 0.0 %
+- Results and images: `public/samples/stress/`.
+- Larger Gemini models (`gemini-3.8-flash`, `gemini-3.5-flash`) did not answer within 90 s on the free tier on the recording day, so the recordings use Flash-Lite.
 
 ## How it is built
 

@@ -99,6 +99,17 @@ test('number check: table values match, category numbers are labels, others are 
   assert.deepEqual(c.map((x) => [x.text, x.status]), [['2025', 'label'], ['50', 'match'], ['150', 'check'], ['200', 'match']]);
 });
 
+test('years used as series names are labels, not misreadings', () => {
+  // Recorded reading of the "recycling" sample: the legend is 2024 / 2025.
+  const r = reading({
+    categories: ['North', 'East'],
+    series: [{ name: '2024', values: [20, 60] }, { name: '2025', values: [65, 20] }],
+    summary: 'North rose from 20 in 2024 to 65 in 2025; 99 is not in the table.',
+  }).value;
+  assert.deepEqual(checkClaims(r.summary, r).map((x) => [x.text, x.status]),
+    [['20', 'match'], ['2024', 'label'], ['65', 'match'], ['2025', 'label'], ['99', 'check']]);
+});
+
 test('number check reacts to an edited table', () => {
   const r = reading().value;
   assert.equal(checkClaims(r.summary, r)[0].status, 'match');
