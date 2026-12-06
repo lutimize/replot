@@ -1,0 +1,11 @@
+{
+  "recorded": [
+    "weekday-visits",
+    "bus-riders",
+    "recycling",
+    "commute",
+    "study-hours",
+    "energy"
+  ],
+  "benchmark": true
+}

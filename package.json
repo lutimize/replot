@@ -1,0 +1,22 @@
+{
+  "name": "replot",
+  "version": "1.0.0",
+  "description": "Replot: chart descriptions you can check. Gemini reads a chart image into a table; the app replots it beside the original, writes alt text from the table, and flags numbers it cannot find.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/dev.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.64.1"
+  }
+}

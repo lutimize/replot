@@ -1,0 +1,55 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "line",
+    "title": "Average daily bus riders",
+    "x_label": "Month",
+    "y_label": "Riders (thousands)",
+    "unit": "thousands",
+    "log_scale": false,
+    "categories": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "series": [
+      {
+        "name": "Riders (thousands)",
+        "values": [
+          51.2,
+          55,
+          54.5,
+          54.5,
+          49.7,
+          46.2,
+          46.7,
+          42.2,
+          36.2,
+          39.1,
+          38.6,
+          43.2
+        ]
+      }
+    ],
+    "values_source": "estimated_from_axis",
+    "summary": "This line chart displays the average daily bus riders in thousands across twelve months, from January to December. Ridership starts at 51.2 thousand in January, peaks at 55 thousand in February, and then generally decreases to a low of 36.2 thousand in September before recovering to 43.2 thousand in December.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 1790,
+    "inputTokens": 1529,
+    "outputTokens": 355,
+    "at": "2026-12-06T14:24:41.655Z",
+    "recorded": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "line",
+    "title": "Weekly study hours",
+    "x_label": "Week",
+    "y_label": "Hours",
+    "unit": "",
+    "log_scale": false,
+    "categories": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5",
+      "W6",
+      "W7",
+      "W8"
+    ],
+    "series": [
+      {
+        "name": "Group A",
+        "values": [
+          22,
+          22,
+          21.5,
+          21.5,
+          20.5,
+          20.5,
+          21.5,
+          20.5
+        ]
+      },
+      {
+        "name": "Group B",
+        "values": [
+          8,
+          8,
+          6.5,
+          6,
+          5,
+          5.5,
+          4.5,
+          6.5
+        ]
+      }
+    ],
+    "values_source": "printed_labels",
+    "summary": "This line chart shows weekly study hours for Group A and Group B over eight weeks. Group A consistently maintains much higher study hours, ranging between 20.5 and 22. Group B starts at 8 hours in week 1 and fluctuates downwards before finishing at 6.5 hours in week 8.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 2033,
+    "inputTokens": 1529,
+    "outputTokens": 361,
+    "at": "2026-12-06T14:24:48.345Z",
+    "recorded": true
+  }
+}

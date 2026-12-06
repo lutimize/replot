@@ -1,0 +1,41 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "bar",
+    "title": "Average commute time by line\nSynthetic sample data",
+    "x_label": "Line",
+    "y_label": "Minutes",
+    "unit": "",
+    "log_scale": false,
+    "categories": [
+      "Line 1",
+      "Line 2",
+      "Line 3",
+      "Line 4",
+      "Line 5"
+    ],
+    "series": [
+      {
+        "name": "Minutes",
+        "values": [
+          28,
+          22,
+          28,
+          40,
+          21
+        ]
+      }
+    ],
+    "values_source": "estimated_from_axis",
+    "summary": "This bar chart shows the average commute time in minutes across five different lines. Line 4 has the highest commute time at 40 minutes, while Line 5 has the lowest at 21 minutes.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 2432,
+    "inputTokens": 1529,
+    "outputTokens": 243,
+    "at": "2026-12-06T14:24:46.299Z",
+    "recorded": true
+  }
+}

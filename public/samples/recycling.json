@@ -1,0 +1,48 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "grouped_bar",
+    "title": "Recycling collected by district",
+    "x_label": "District",
+    "y_label": "Tonnes",
+    "unit": "Tonnes",
+    "log_scale": false,
+    "categories": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "series": [
+      {
+        "name": "2024",
+        "values": [
+          20,
+          60,
+          54,
+          52
+        ]
+      },
+      {
+        "name": "2025",
+        "values": [
+          65,
+          20,
+          49,
+          52
+        ]
+      }
+    ],
+    "values_source": "estimated_from_axis",
+    "summary": "This grouped bar chart displays recycling collected in tonnes by district for 2024 and 2025. North saw the largest change, with recycling increasing from 20 tonnes in 2024 to 65 tonnes in 2025. Conversely, East dropped from 60 tonnes in 2024 to 20 tonnes in 2025.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 2185,
+    "inputTokens": 1529,
+    "outputTokens": 313,
+    "at": "2026-12-06T14:24:43.854Z",
+    "recorded": true
+  }
+}

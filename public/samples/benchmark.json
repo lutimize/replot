@@ -1,0 +1,650 @@
+{
+  "at": "2026-12-06T14:24:51.909Z",
+  "rows": [
+    {
+      "seed": 1000,
+      "kind": "bar",
+      "printed": false,
+      "title": "Share of students who cycle to school",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2796,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "bar",
+        "title": "Share of students who cycle to school",
+        "x_label": "Grade",
+        "y_label": "Percent",
+        "unit": "%",
+        "log_scale": false,
+        "categories": [
+          "Grade 7",
+          "Grade 8",
+          "Grade 9",
+          "Grade 10",
+          "Grade 11",
+          "Grade 12"
+        ],
+        "series": [
+          {
+            "name": "Percent",
+            "values": [
+              27.5,
+              34,
+              4.5,
+              18.5,
+              14,
+              8
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This bar chart titled Share of students who cycle to school shows the percentage of students cycling per grade. Values range from 4.5 percent in Grade 9 to 34 percent in Grade 8, showing a fluctuating trend across grade levels.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1001,
+      "kind": "line",
+      "printed": false,
+      "title": "Average daily bus riders",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2749,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "line",
+        "title": "Average daily bus riders",
+        "x_label": "Month",
+        "y_label": "Riders (thousands)",
+        "unit": "thousands",
+        "log_scale": false,
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov"
+        ],
+        "series": [
+          {
+            "name": "Riders (thousands)",
+            "values": [
+              34,
+              36.5,
+              43.5,
+              45,
+              50.5,
+              53,
+              51,
+              45.5,
+              39.5,
+              41.5,
+              41.5
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This line chart shows the average daily bus riders in thousands across eleven months. Ridership increases from 34 in January to a peak of 53 in June, before declining to 39.5 in September and stabilizing around 41.5 in October and November.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1002,
+      "kind": "grouped_bar",
+      "printed": false,
+      "title": "Club sign-ups by term",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 1883,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "grouped_bar",
+        "title": "Club sign-ups by term",
+        "x_label": "Club",
+        "y_label": "Students",
+        "unit": "",
+        "log_scale": false,
+        "categories": [
+          "Robotics",
+          "Choir",
+          "Debate",
+          "Football",
+          "Art"
+        ],
+        "series": [
+          {
+            "name": "Spring",
+            "values": [
+              23,
+              23,
+              27,
+              31,
+              21
+            ]
+          },
+          {
+            "name": "Fall",
+            "values": [
+              43,
+              10,
+              41,
+              24,
+              6
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "Grouped bar chart showing club sign-ups by term across Robotics, Choir, Debate, Football, and Art. Fall sign-ups are highest for Robotics at 43, while Art has the lowest Fall sign-ups at 6. Football leads the Spring term with 31 sign-ups.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1003,
+      "kind": "bar",
+      "printed": false,
+      "title": "Bike-share trips by station",
+      "typeOk": true,
+      "meanErrPct": 0.31645569620253167,
+      "maxErrPct": 0.6329113924050633,
+      "missing": 0,
+      "pass": true,
+      "ms": 1897,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "bar",
+        "title": "Bike-share trips by station",
+        "x_label": "Station",
+        "y_label": "Trips per day",
+        "unit": "Trips per day",
+        "log_scale": false,
+        "categories": [
+          "Harbor",
+          "Market",
+          "Campus",
+          "Station Sq.",
+          "Riverside",
+          "Old Town"
+        ],
+        "series": [
+          {
+            "name": "Trips per day",
+            "values": [
+              150,
+              153,
+              96,
+              141,
+              80,
+              158
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This bar chart displays bike-share trips per day across six stations. Old Town recorded the highest activity at 158 trips per day, closely followed by Market at 153. Riverside experienced the lowest usage with 80 trips per day.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1004,
+      "kind": "line",
+      "printed": false,
+      "title": "Average daily bus riders",
+      "typeOk": true,
+      "meanErrPct": 0.07390983000739204,
+      "maxErrPct": 0.1626016260162625,
+      "missing": 0,
+      "pass": true,
+      "ms": 1910,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "line",
+        "title": "Average daily bus riders",
+        "x_label": "Month",
+        "y_label": "Riders (thousands)",
+        "unit": "thousands",
+        "log_scale": false,
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov"
+        ],
+        "series": [
+          {
+            "name": "Riders (thousands)",
+            "values": [
+              60,
+              61,
+              53.6,
+              54.6,
+              56.5,
+              54.6,
+              59,
+              55.5,
+              61.5,
+              54.1,
+              51.6
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This line chart shows the average daily bus riders in thousands across months from January to November. Ridership fluctuates throughout the period, reaching a peak of 61.5 in September and a low of 51.6 in November.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1005,
+      "kind": "grouped_bar",
+      "printed": true,
+      "title": "Club sign-ups by term",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2670,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "grouped_bar",
+        "title": "Club sign-ups by term",
+        "x_label": "Club",
+        "y_label": "Students",
+        "unit": "Students",
+        "log_scale": false,
+        "categories": [
+          "Robotics",
+          "Choir",
+          "Debate",
+          "Football",
+          "Art"
+        ],
+        "series": [
+          {
+            "name": "Spring",
+            "values": [
+              29,
+              30,
+              35,
+              20,
+              16
+            ]
+          },
+          {
+            "name": "Fall",
+            "values": [
+              44,
+              17,
+              41,
+              12,
+              45
+            ]
+          }
+        ],
+        "values_source": "printed_labels",
+        "summary": "This grouped bar chart displays club sign-ups by term for Spring and Fall across five clubs. Fall sign-ups reached a maximum of 45 students in the Art club, while Spring sign-ups peaked at 35 in Debate. The lowest participation was recorded in Football for Fall with 12 students.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1006,
+      "kind": "bar",
+      "printed": true,
+      "title": "Bike-share trips by station",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2507,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "bar",
+        "title": "Bike-share trips by station",
+        "x_label": "Station",
+        "y_label": "Trips per day",
+        "unit": "",
+        "log_scale": false,
+        "categories": [
+          "Harbor",
+          "Market",
+          "Campus",
+          "Station Sq.",
+          "Riverside",
+          "Old Town"
+        ],
+        "series": [
+          {
+            "name": "Trips per day",
+            "values": [
+              151,
+              155,
+              143,
+              155,
+              47,
+              75
+            ]
+          }
+        ],
+        "values_source": "printed_labels",
+        "summary": "This bar chart shows bike-share trips by station, with units in trips per day. Market and Station Sq. have the highest values at 155, while Riverside has the lowest at 47.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1007,
+      "kind": "line",
+      "printed": false,
+      "title": "Monthly rainfall",
+      "typeOk": true,
+      "meanErrPct": 0.25000000000000006,
+      "maxErrPct": 0.7692307692307693,
+      "missing": 0,
+      "pass": true,
+      "ms": 2762,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "line",
+        "title": "Monthly rainfall",
+        "x_label": "Month",
+        "y_label": "Rainfall (mm)",
+        "unit": "mm",
+        "log_scale": false,
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct"
+        ],
+        "series": [
+          {
+            "name": "Coast",
+            "values": [
+              30,
+              10,
+              10,
+              10,
+              15,
+              10,
+              30,
+              10,
+              10,
+              35
+            ]
+          },
+          {
+            "name": "Inland",
+            "values": [
+              222,
+              242,
+              261,
+              261,
+              261,
+              261,
+              237,
+              241,
+              261,
+              261
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This line chart shows monthly rainfall in mm for two regions, Coast and Inland, from January to October. Inland consistently experiences much higher rainfall than Coast throughout the period, remaining mostly between 230 and 261 mm. Coast stays relatively low and flat, fluctuating mostly between 10 and 35 mm.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1008,
+      "kind": "grouped_bar",
+      "printed": false,
+      "title": "Energy use by building",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2998,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "grouped_bar",
+        "title": "Energy use by building",
+        "x_label": "Building",
+        "y_label": "MWh",
+        "unit": "MWh",
+        "log_scale": false,
+        "categories": [
+          "Library",
+          "Gym",
+          "Lab A",
+          "Lab B"
+        ],
+        "series": [
+          {
+            "name": "Q1",
+            "values": [
+              130,
+              195,
+              125,
+              145
+            ]
+          },
+          {
+            "name": "Q2",
+            "values": [
+              110,
+              200,
+              105,
+              155
+            ]
+          },
+          {
+            "name": "Q3",
+            "values": [
+              80,
+              45,
+              180,
+              200
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "Grouped bar chart showing energy use by building across three quarters, measured in MWh. Gym records the highest Q2 value at 200, while Library has the lowest Q3 value at 80.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1009,
+      "kind": "bar",
+      "printed": true,
+      "title": "Average commute time by line",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 1853,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "bar",
+        "title": "Average commute time by line",
+        "x_label": "Line",
+        "y_label": "Minutes",
+        "unit": "minutes",
+        "log_scale": false,
+        "categories": [
+          "Line 1",
+          "Line 2",
+          "Line 3",
+          "Line 4",
+          "Line 5"
+        ],
+        "series": [
+          {
+            "name": "Minutes",
+            "values": [
+              36,
+              37,
+              49,
+              31,
+              46
+            ]
+          }
+        ],
+        "values_source": "printed_labels",
+        "summary": "This bar chart displays the average commute time in minutes across five different lines. Line 3 has the highest average commute time at 49 minutes, while Line 4 has the lowest at 31 minutes.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1010,
+      "kind": "line",
+      "printed": false,
+      "title": "Weekly study hours",
+      "typeOk": true,
+      "meanErrPct": 0,
+      "maxErrPct": 0,
+      "missing": 0,
+      "pass": true,
+      "ms": 2370,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "line",
+        "title": "Weekly study hours",
+        "x_label": "Week",
+        "y_label": "Hours",
+        "unit": "",
+        "log_scale": false,
+        "categories": [
+          "W1",
+          "W2",
+          "W3",
+          "W4",
+          "W5"
+        ],
+        "series": [
+          {
+            "name": "Group A",
+            "values": [
+              19.5,
+              18,
+              17,
+              15.5,
+              17.5
+            ]
+          },
+          {
+            "name": "Group B",
+            "values": [
+              14,
+              13.5,
+              13.5,
+              11.5,
+              12
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This line chart shows weekly study hours across five weeks for two groups. Group A consistently records higher study hours than Group B, peaking at 19.5 in W1 and dropping to a low of 15.5 in W4. Group B ranges between 11.5 and 14 hours across the same period.",
+        "caveats": []
+      }
+    },
+    {
+      "seed": 1011,
+      "kind": "grouped_bar",
+      "printed": false,
+      "title": "Energy use by building",
+      "typeOk": true,
+      "meanErrPct": 0.02032520325203252,
+      "maxErrPct": 0.24390243902439024,
+      "missing": 0,
+      "pass": true,
+      "ms": 2446,
+      "model": "gemini-3.5-flash-lite",
+      "reading": {
+        "is_chart": true,
+        "chart_type": "grouped_bar",
+        "title": "Energy use by building",
+        "x_label": "Building",
+        "y_label": "MWh",
+        "unit": "MWh",
+        "log_scale": false,
+        "categories": [
+          "Library",
+          "Gym",
+          "Lab A",
+          "Lab B"
+        ],
+        "series": [
+          {
+            "name": "Q1",
+            "values": [
+              205.5,
+              185,
+              90,
+              115
+            ]
+          },
+          {
+            "name": "Q2",
+            "values": [
+              40,
+              40,
+              195,
+              125
+            ]
+          },
+          {
+            "name": "Q3",
+            "values": [
+              165,
+              75,
+              180,
+              100
+            ]
+          }
+        ],
+        "values_source": "estimated_from_axis",
+        "summary": "This grouped bar chart displays energy use in MWh by building across three quarters. Library has the highest Q1 energy use at 205.5 MWh, while Lab A records the highest Q2 energy use at 195 MWh.",
+        "caveats": []
+      }
+    }
+  ]
+}

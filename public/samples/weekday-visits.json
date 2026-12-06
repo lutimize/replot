@@ -1,0 +1,45 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "bar",
+    "title": "Library visits by weekday",
+    "x_label": "Day",
+    "y_label": "Visits",
+    "unit": "",
+    "log_scale": false,
+    "categories": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "series": [
+      {
+        "name": "Visits",
+        "values": [
+          171,
+          252,
+          360,
+          282,
+          240,
+          194,
+          330
+        ]
+      }
+    ],
+    "values_source": "printed_labels",
+    "summary": "This bar chart titled Library visits by weekday shows the number of visits for each day of the week, ranging from 171 on Monday to 360 on Wednesday. Visits peak on Wednesday at 360, followed by Sunday at 330, while Monday sees the lowest with 171.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 1907,
+    "inputTokens": 1529,
+    "outputTokens": 278,
+    "at": "2026-12-06T14:24:39.838Z",
+    "recorded": true
+  }
+}

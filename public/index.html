@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Replot: chart descriptions you can check</title>
+  <meta name="description" content="Gemini reads a chart image into a data table. Replot draws that table again beside the original, writes alt text from it, and flags numbers it cannot find.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="15" width="6" height="13" rx="1"/><rect x="13" y="8" width="6" height="20" rx="1"/><rect x="23" y="12" width="6" height="16" rx="1"/><path d="M4 12 L16 5 L26 9" fill="none" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <span class="name">Replot</span>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-read" aria-controls="view-read" aria-selected="true">Read a chart</button>
+        <button role="tab" id="tab-bench" aria-controls="view-bench" aria-selected="false" tabindex="-1">Benchmark</button>
+        <button role="tab" id="tab-how" aria-controls="view-how" aria-selected="false" tabindex="-1">How it works</button>
+      </nav>
+      <span id="mode" class="badge" aria-live="polite">Checking…</span>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="view-read" role="tabpanel" aria-labelledby="tab-read">
+      <div class="intro">
+        <h1>Chart descriptions you can check.</h1>
+        <p class="lede">A model reads the chart into a table. Replot draws that table again next to the original, writes the alt text from it, and marks every number it cannot find. You see the reading before you trust it.</p>
+      </div>
+
+      <div class="step">
+        <h2><span class="num">1</span> Choose a chart</h2>
+        <div class="pick">
+          <div id="samples" class="samples" aria-label="Sample charts"></div>
+          <div id="drop" class="drop" tabindex="0" role="button" aria-describedby="drop-hint">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M6 10l6-6 6 6M4 20h16" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <strong>Upload your own chart</strong>
+            <span id="drop-hint">Click, drop, or paste an image (PNG, JPEG, WebP, GIF, up to 5 MB). Needs live mode.</span>
+            <input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <h2><span class="num">2</span> Read it and compare</h2>
+          <button id="read" class="btn" disabled>Read chart</button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">Pick a sample or upload a chart.</p>
+        <div class="compare">
+          <figure class="panel">
+            <figcaption>Original</figcaption>
+            <div class="frame"><img id="original" alt="" hidden><p id="original-empty" class="empty">No chart yet.</p></div>
+          </figure>
+          <figure class="panel">
+            <figcaption>Replot <span class="cap-note">drawn from the reading, not from the image</span></figcaption>
+            <div class="frame"><canvas id="replot" width="960" height="600" role="img" aria-label="No reading yet." hidden></canvas><p id="replot-empty" class="empty">The replot appears after a reading.</p></div>
+          </figure>
+        </div>
+      </div>
+
+      <div id="results" class="step" hidden>
+        <h2><span class="num">3</span> Check the description and the numbers</h2>
+        <div id="source-note" class="note"></div>
+        <div class="results">
+          <article class="card desc">
+            <h3>Alt text</h3>
+            <p id="summary" class="summary"></p>
+            <p id="data-sentence" class="data-sentence"></p>
+            <ul id="claim-legend" class="legend">
+              <li><mark class="match">12</mark> found in the table</li>
+              <li><mark class="label">2025</mark> a category name</li>
+              <li><mark class="check">40</mark> not in the table: a total, a difference, or a misreading</li>
+            </ul>
+            <div id="caveats"></div>
+            <div class="copy-row">
+              <button class="btn ghost" data-copy="alt">Copy alt text</button>
+              <button class="btn ghost" data-copy="csv">Copy CSV</button>
+              <button class="btn ghost" data-copy="html">Copy HTML table</button>
+            </div>
+            <p id="copy-status" class="status small" role="status" aria-live="polite"></p>
+          </article>
+          <article class="card table-card">
+            <div class="table-head">
+              <h3>Data table</h3>
+              <span id="values-source" class="tag"></span>
+            </div>
+            <p class="small muted">Edit any value. The replot, the data sentence and the number marks update at once.</p>
+            <div id="score" class="score" hidden></div>
+            <div class="table-scroll"><table id="table"></table></div>
+            <ul id="issues" class="issues"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-bench" role="tabpanel" aria-labelledby="tab-bench" hidden>
+      <div class="intro">
+        <h1>How well does it read?</h1>
+        <p class="lede">The benchmark draws fresh charts from random data, so the true values are known. Each chart goes to the model like an upload, and the reading is scored against the data that drew it. Error is measured as a share of the tallest value: 2&nbsp;% means two percent of the tallest bar.</p>
+      </div>
+      <div class="card bench-controls">
+        <label for="bench-n">Charts</label>
+        <select id="bench-n"><option>6</option><option selected>12</option><option>24</option></select>
+        <button id="bench-run" class="btn">Run benchmark</button>
+        <button id="bench-save" class="btn ghost" hidden>Download results (JSON)</button>
+        <p id="bench-status" class="status" role="status" aria-live="polite"></p>
+      </div>
+      <div id="bench-summary" class="bench-summary"></div>
+      <div class="table-scroll"><table id="bench-table" class="bench-table"></table></div>
+    </section>
+
+    <section id="view-how" role="tabpanel" aria-labelledby="tab-how" hidden>
+      <div class="intro">
+        <h1>How it works</h1>
+        <p class="lede">One model call per chart. Everything after it is plain code you can read, so the description cannot say something the table does not.</p>
+      </div>
+      <ol class="how">
+        <li><h3>Read</h3><p>The image goes to Gemini with a fixed schema: chart type, labels, unit, categories, one value per category per series, whether values were printed or estimated from gridlines, a short summary, and caveats. The answer is validated against the schema before the app uses it.</p></li>
+        <li><h3>Replot</h3><p>The table is drawn again in a plain style, next to the original. A misread bar or a missing series is easy to spot by eye, even for someone who cannot read the numbers.</p></li>
+        <li><h3>Describe</h3><p>The alt text has two parts. The model writes the summary: what the chart is about and its main pattern. Code writes the data sentence from the table, so it always matches the numbers you see and edit.</p></li>
+        <li><h3>Check</h3><p>Every number in the summary is looked up in the table. A number that is not there is marked, because it may be a sum, a difference, or a misreading. On sample charts the reading is also scored against the true data.</p></li>
+      </ol>
+      <h2 class="h2-plain">Known limits</h2>
+      <ul class="limits">
+        <li>Values without printed labels are estimates. Their accuracy depends on how far apart the gridlines are.</li>
+        <li>Pie, stacked and scatter charts are read, but replotted as plain bars or lines, so the side-by-side view is weaker for them.</li>
+        <li>Log scales, broken axes and dual y-axes are flagged only if the model notices them.</li>
+        <li>The number check finds numbers, not claims: "rose sharply" is not checked.</li>
+        <li>Uploaded images are sent to the AI provider to be read and are not stored by this app.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Built for AI OpenBuild 2026. Sample charts use synthetic data. Model: <span id="model-name">none (demo mode)</span>.</p>
+  </footer>
+</body>
+</html>

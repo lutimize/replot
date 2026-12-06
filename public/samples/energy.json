@@ -1,0 +1,57 @@
+{
+  "reading": {
+    "is_chart": true,
+    "chart_type": "grouped_bar",
+    "title": "Energy use by building",
+    "x_label": "Building",
+    "y_label": "MWh",
+    "unit": "MWh",
+    "log_scale": false,
+    "categories": [
+      "Library",
+      "Gym",
+      "Lab A",
+      "Lab B"
+    ],
+    "series": [
+      {
+        "name": "Q1",
+        "values": [
+          135,
+          215,
+          215,
+          90
+        ]
+      },
+      {
+        "name": "Q2",
+        "values": [
+          170,
+          115,
+          220,
+          120
+        ]
+      },
+      {
+        "name": "Q3",
+        "values": [
+          65,
+          115,
+          85,
+          70
+        ]
+      }
+    ],
+    "values_source": "printed_labels",
+    "summary": "This grouped bar chart displays energy use by building across three quarters, measured in MWh. Lab A has the highest overall energy consumption with 220 MWh in Q2, while Library records the lowest in Q3 at 65 MWh.",
+    "caveats": []
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "ms": 3543,
+    "inputTokens": 1529,
+    "outputTokens": 328,
+    "at": "2026-12-06T14:24:51.901Z",
+    "recorded": true
+  }
+}
